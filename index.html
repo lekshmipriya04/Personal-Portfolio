@@ -1,27 +1,29 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>M. R. Lekshmi Priya — Data Analyst & Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>M. R. Lekshmi Priya — Data Analyst &amp; Developer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=DM+Mono:wght@300;400;500&amp;family=Outfit:wght@200;300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
     :root {
-  --bg: #f8fafc;
-  --bg2: #ffffff;
-  --surface: #ffffff;      
-  --surface2: #f1f5f9;
-  --border: rgba(0, 0, 0, 0.08);
-  --accent: #6366f1;
-  --accent2: #0ea5e9;
-  --accent3: #f59e0b;
-  --text: #0f172a;
-  --text-muted: #475569;
-  --text-dim: #94a3b8;
-  --glow: rgba(99, 102, 241, 0.15);
-}
+      --bg: #f8fafc;
+      --bg2: #ffffff;
+      --surface: #ffffff;
+      --surface2: #f1f5f9;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #6366f1;
+      --accent2: #0ea5e9;
+      --accent3: #f59e0b;
+      --gold: #b8860b;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-dim: #94a3b8;
+      --glow: rgba(99, 102, 241, 0.15);
+    }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -35,9 +37,14 @@
     }
 
     .grid-bg {
+      position: fixed;
+      inset: 0;
       background-image:
         linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px),
         linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: 0;
     }
 
     nav {
@@ -48,7 +55,7 @@
       justify-content: space-between;
       align-items: center;
       padding: 1.4rem 4rem;
-      background: rgba(255, 255, 255, 0.8);
+      background: rgba(255, 255, 255, 0.85);
       backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border);
     }
@@ -99,7 +106,7 @@
       padding: 0 3rem;
     }
 
-    /* HERO */
+    /* ── HERO ── */
     #hero {
       min-height: 100vh;
       display: flex;
@@ -185,7 +192,7 @@
     .btn-primary {
       padding: 0.85rem 2.2rem;
       background: var(--accent);
-      color: var(--bg);
+      color: #fff;
       font-family: 'DM Mono', monospace;
       font-size: 0.72rem;
       font-weight: 500;
@@ -210,7 +217,7 @@
     }
 
     .btn-primary:hover::before { transform: scaleX(1); }
-    .btn-primary:hover { box-shadow: 0 0 30px rgba(180,150,255,0.4); }
+    .btn-primary:hover { box-shadow: 0 0 30px rgba(99,102,241,0.3); }
 
     .btn-outline {
       padding: 0.85rem 2.2rem;
@@ -249,7 +256,7 @@
     .photo-frame::before {
       content: '';
       position: absolute;
-      inset: -2px; 
+      inset: -2px;
       background: linear-gradient(135deg, var(--accent), var(--accent2), transparent 60%);
       border-radius: 4px;
       z-index: -1;
@@ -259,34 +266,34 @@
       content: '';
       position: absolute;
       top: 18px; left: 18px; right: -18px; bottom: -18px;
-      border: 1.5px solid rgba(0,0,0,0.1);
+      border: 1.5px solid rgba(0,0,0,0.08);
       border-radius: 4px;
       z-index: -2;
-    }
-
-    .photo-inner {
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(160deg, var(--surface2) 0%, var(--surface) 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      position: relative;
-    }
-    
-    .profile-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top;
-      border-radius: 4px;
     }
 
     .photo-frame:hover {
       transform: translateY(-6px);
       transition: all 0.3s ease;
       box-shadow: 0 30px 70px rgba(0,0,0,0.12);
+    }
+
+    .photo-inner {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(160deg, #ece9ff 0%, #f5f4fa 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+      border-radius: 2px;
+    }
+
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
     }
 
     .photo-badge {
@@ -339,7 +346,7 @@
       animation: scrollBounce 2s ease-in-out infinite;
     }
 
-    /* SECTION HEADERS */
+    /* ── SECTION HEADERS ── */
     .section-header { margin-bottom: 4rem; }
 
     .section-eyebrow {
@@ -374,7 +381,7 @@
       color: var(--accent);
     }
 
-    /* ABOUT */
+    /* ── ABOUT ── */
     #about {
       padding: 8rem 0;
       background: var(--bg2);
@@ -394,10 +401,7 @@
       line-height: 1.85;
     }
 
-    .about-text p strong {
-      color: var(--text);
-      font-weight: 500;
-    }
+    .about-text p strong { color: var(--text); font-weight: 500; }
 
     .highlight-box {
       background: var(--surface);
@@ -427,7 +431,7 @@
       padding: 1.8rem;
       position: relative;
       overflow: hidden;
-      transition: border-color 0.3s, transform 0.3s;
+      transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
     }
 
     .stat-card::before {
@@ -439,8 +443,9 @@
     }
 
     .stat-card:hover {
-      border-color: rgba(180,150,255,0.3);
+      border-color: rgba(99,102,241,0.25);
       transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(99,102,241,0.07);
     }
 
     .stat-num {
@@ -460,7 +465,7 @@
       text-transform: uppercase;
     }
 
-    /* SKILLS */
+    /* ── SKILLS ── */
     #skills { padding: 8rem 0; }
 
     .skills-grid {
@@ -474,6 +479,7 @@
       border: 1px solid var(--border);
       padding: 2rem;
       position: relative;
+      overflow: hidden;
       transition: all 0.3s;
     }
 
@@ -481,15 +487,15 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(135deg, rgba(180,150,255,0.04), transparent);
+      background: linear-gradient(135deg, rgba(99,102,241,0.04), transparent);
       opacity: 0;
       transition: opacity 0.3s;
     }
 
     .skill-category:hover {
-      border-color: rgba(180,150,255,0.25);
+      border-color: rgba(99,102,241,0.25);
       transform: translateY(-4px);
-      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+      box-shadow: 0 20px 50px rgba(99,102,241,0.08);
     }
 
     .skill-category:hover::after { opacity: 1; }
@@ -511,20 +517,20 @@
       font-family: 'DM Mono', monospace;
       font-size: 0.65rem;
       padding: 0.3rem 0.7rem;
-      background: rgba(180,150,255,0.08);
-      border: 1px solid rgba(180,150,255,0.15);
+      background: rgba(99,102,241,0.07);
+      border: 1px solid rgba(99,102,241,0.15);
       color: var(--text-muted);
       letter-spacing: 0.08em;
       transition: all 0.2s;
     }
 
     .skill-tag:hover {
-      background: rgba(180,150,255,0.15);
+      background: rgba(99,102,241,0.14);
       color: var(--accent);
       border-color: var(--accent);
     }
 
-    /* EDUCATION */
+    /* ── EDUCATION ── */
     #education {
       padding: 8rem 0;
       background: var(--bg2);
@@ -559,7 +565,7 @@
       width: 10px; height: 10px;
       border-radius: 50%;
       background: var(--accent);
-      box-shadow: 0 0 15px rgba(180,150,255,0.5);
+      box-shadow: 0 0 12px rgba(99,102,241,0.4);
     }
 
     .timeline-date {
@@ -592,9 +598,7 @@
     }
 
     /* ── PROJECTS ── */
-    #projects {
-      padding: 8rem 0;
-    }
+    #projects { padding: 8rem 0; }
 
     .projects-category-label {
       font-family: 'DM Mono', monospace;
@@ -616,9 +620,7 @@
       background: var(--border);
     }
 
-    .projects-category-label:first-of-type {
-      margin-top: 0;
-    }
+    .projects-category-label:first-of-type { margin-top: 0; }
 
     .projects-grid {
       display: grid;
@@ -643,7 +645,6 @@
       position: absolute;
       top: 0; left: 0; right: 0;
       height: 2px;
-      transition: opacity 0.3s;
     }
 
     .project-card.ml::before {
@@ -654,10 +655,15 @@
       background: linear-gradient(to right, var(--accent2), var(--accent3));
     }
 
+    /* new badge colour for infra / distributed systems */
+    .project-card.infra::before {
+      background: linear-gradient(to right, #10b981, #0ea5e9);
+    }
+
     .project-card:hover {
       border-color: rgba(99, 102, 241, 0.2);
       transform: translateY(-5px);
-      box-shadow: 0 24px 60px rgba(0,0,0,0.08);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.07);
     }
 
     .project-type-badge {
@@ -685,6 +691,12 @@
       border: 1px solid rgba(14, 165, 233, 0.2);
     }
 
+    .project-type-badge.infra {
+      background: rgba(16, 185, 129, 0.08);
+      color: #059669;
+      border: 1px solid rgba(16, 185, 129, 0.2);
+    }
+
     .project-title {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.45rem;
@@ -698,6 +710,31 @@
       color: var(--text-muted);
       line-height: 1.75;
       flex: 1;
+    }
+
+    .project-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      flex: 1;
+    }
+
+    .project-bullets li {
+      display: flex;
+      gap: 0.7rem;
+      align-items: flex-start;
+    }
+
+    .project-bullets li::before {
+      content: '–';
+      color: var(--accent);
+      font-family: 'DM Mono', monospace;
+      flex-shrink: 0;
+      margin-top: 0.05rem;
     }
 
     .project-footer {
@@ -728,13 +765,27 @@
       transition: transform 0.25s;
     }
 
-    .project-github-link:hover {
-      color: var(--accent);
+    .project-github-link:hover { color: var(--accent); }
+    .project-github-link:hover svg { transform: translateY(-1px); stroke: var(--accent); }
+
+    .project-ext-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #059669;
+      text-decoration: none;
+      transition: all 0.25s;
+      border: 1px solid rgba(16,185,129,0.3);
+      padding: 0.3rem 0.7rem;
     }
 
-    .project-github-link:hover svg {
-      transform: translateY(-1px);
-      stroke: var(--accent);
+    .project-ext-link:hover {
+      background: rgba(16,185,129,0.08);
+      border-color: #059669;
     }
 
     .project-card-icon {
@@ -746,11 +797,9 @@
       transition: opacity 0.3s;
     }
 
-    .project-card:hover .project-card-icon {
-      opacity: 0.3;
-    }
+    .project-card:hover .project-card-icon { opacity: 0.3; }
 
-    /* ACHIEVEMENTS */
+    /* ── ACHIEVEMENTS ── */
     #achievements { padding: 8rem 0; }
 
     .achievement-card {
@@ -776,9 +825,9 @@
     }
 
     .achievement-card:hover {
-      border-color: rgba(212,175,122,0.3);
+      border-color: rgba(184,134,11,0.25);
       transform: translateY(-5px);
-      box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.07);
     }
 
     .achievement-rank {
@@ -788,7 +837,6 @@
       color: var(--gold);
       line-height: 1;
       flex-shrink: 0;
-      opacity: 0.9;
     }
 
     .achievement-content h3 {
@@ -809,10 +857,10 @@
       position: absolute;
       top: 1.5rem; right: 1.5rem;
       font-size: 1.8rem;
-      opacity: 0.3;
+      opacity: 0.25;
     }
 
-    /* HOBBIES */
+    /* ── HOBBIES ── */
     #interests {
       padding: 8rem 0;
       background: var(--bg2);
@@ -849,15 +897,12 @@
     .hobby-card:hover::before { transform: scaleX(1); }
 
     .hobby-card:hover {
-      border-color: rgba(126,184,247,0.3);
+      border-color: rgba(14,165,233,0.2);
       transform: translateY(-5px);
+      box-shadow: 0 16px 40px rgba(14,165,233,0.07);
     }
 
-    .hobby-emoji {
-      font-size: 2.8rem;
-      margin-bottom: 1rem;
-      display: block;
-    }
+    .hobby-emoji { font-size: 2.8rem; margin-bottom: 1rem; display: block; }
 
     .hobby-name {
       font-family: 'Cormorant Garamond', serif;
@@ -873,7 +918,7 @@
       letter-spacing: 0.1em;
     }
 
-    /* CONTACT */
+    /* ── CONTACT ── */
     #contact { padding: 8rem 0 6rem; }
 
     .contact-inner {
@@ -917,7 +962,7 @@
     }
 
     .contact-link:hover {
-      border-color: rgba(180,150,255,0.3);
+      border-color: rgba(99,102,241,0.25);
       background: var(--surface2);
       transform: translateX(6px);
     }
@@ -927,7 +972,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(180,150,255,0.1);
+      background: rgba(99,102,241,0.08);
       border: 1px solid var(--border);
       flex-shrink: 0;
     }
@@ -964,7 +1009,7 @@
       color: var(--accent);
     }
 
-    /* FOOTER */
+    /* ── FOOTER ── */
     footer {
       padding: 2rem 0;
       border-top: 1px solid var(--border);
@@ -982,7 +1027,7 @@
 
     footer span { color: var(--accent); }
 
-    /* ANIMATIONS */
+    /* ── ANIMATIONS ── */
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(24px); }
       to { opacity: 1; transform: translateY(0); }
@@ -993,14 +1038,9 @@
       to { opacity: 1; }
     }
 
-    @keyframes spin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-
     @keyframes pulse {
-      0%, 100% { opacity: 0.4; transform: scale(1); }
-      50% { opacity: 0.8; transform: scale(1.3); }
+      0%, 100% { opacity: 0.3; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.3); }
     }
 
     @keyframes scrollBounce {
@@ -1008,7 +1048,7 @@
       50% { transform: scaleY(0.6); opacity: 0.4; }
     }
 
-    /* SCROLL REVEAL */
+    /* ── SCROLL REVEAL ── */
     .reveal {
       opacity: 0;
       transform: translateY(30px);
@@ -1020,7 +1060,7 @@
       transform: translateY(0);
     }
 
-    /* RESPONSIVE */
+    /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
       nav { padding: 1.2rem 2rem; }
       .nav-links { display: none; }
@@ -1041,434 +1081,433 @@
     @media (max-width: 600px) {
       .skills-grid { grid-template-columns: 1fr; }
       .hobbies-flex { flex-direction: column; }
-      .projects-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
-
-  <div class="grid-bg"></div>
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-logo">LP</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <section id="hero">
-    <div class="container">
-      <div class="hero-inner">
-        <div class="hero-content">
-          <div class="hero-tag">Portfolio · 2026</div>
-          <h1 class="hero-name">M. R. <em>Lekshmi</em><br>Priya</h1>
-          <p class="hero-role">Data Analyst & Web Developer</p>
-          <p class="hero-desc">
+<div class="grid-bg"></div>
+<!-- NAV -->
+<nav>
+<div class="nav-logo">LP</div>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<!-- HERO -->
+<section id="hero">
+<div class="container">
+<div class="hero-inner">
+<div class="hero-content">
+<div class="hero-tag">Portfolio · 2026</div>
+<h1 class="hero-name">M. R. <em>Lekshmi</em><br/>Priya</h1>
+<p class="hero-role">Data Analyst &amp; Web Developer</p>
+<p class="hero-desc">
             Transforming raw data into meaningful insights. Currently pursuing MSc Computer Science with Data Analytics at Digital University Kerala — building at the intersection of data science and intelligent systems.
           </p>
-          <div class="hero-cta">
-            <a href="#contact" class="btn-primary">Get in Touch</a>
-            <a href="#about" class="btn-outline">Learn More</a>
-          </div>
-        </div>
-
-        <div class="hero-photo-wrap">
-          <div class="photo-frame">
-            <div class="photo-inner">
-              <img src="my_photo.jpeg" alt="Lekshmi Priya" class="profile-img">
-            </div>
-            <div class="photo-badge">Data Analyst · Developer</div>
-          </div>
-          <div class="dot dot-1"></div>
-          <div class="dot dot-2"></div>
-          <div class="dot dot-3"></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="scroll-indicator">
-      <div class="scroll-line"></div>
-      <span>scroll</span>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">About <em>Me</em></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>
+<div class="hero-cta">
+<a class="btn-primary" href="#contact">Get in Touch</a>
+<a class="btn-outline" href="#about">Learn More</a>
+</div>
+</div>
+<div class="hero-photo-wrap">
+<div class="photo-frame">
+<div class="photo-inner">
+<img alt="Lekshmi Priya" class="profile-img" src="my_photo.jpeg"/>
+</div>
+<div class="photo-badge">Data Analyst · Developer</div>
+</div>
+<div class="dot dot-1"></div>
+<div class="dot dot-2"></div>
+<div class="dot dot-3"></div>
+</div>
+</div>
+</div>
+<div class="scroll-indicator">
+<div class="scroll-line"></div>
+<span>scroll</span>
+</div>
+</section>
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-eyebrow">Who I Am</div>
+<h2 class="section-title">About <em>Me</em></h2>
+</div>
+<div class="about-grid">
+<div class="about-text reveal">
+<p>
             I'm <strong>M. R. Lekshmi Priya</strong>, a passionate data analyst and web developer from Kerala, India. With a strong academic foundation in electronics and a growing expertise in computer science, I bridge the gap between hardware intuition and data-driven software solutions.
           </p>
-          <p>
+<p>
             My journey began with a BSc in Electronics at Kerala University, where I graduated with distinction — ranking <strong>4th in all of Kerala University</strong> in my batch. This academic excellence reflects my commitment to mastering every domain I enter.
           </p>
-          <p>
+<p>
             Today, I'm leveling up at <strong>Digital University Kerala</strong>, pursuing my MSc in Computer Science with a specialization in Data Analytics (2025–2027), where I'm deepening my expertise in machine learning, data visualization, and statistical modeling.
           </p>
-          <div class="highlight-box">
-            <p>"Data is not just numbers — it's the story of how the world works."</p>
-          </div>
-        </div>
-        <div class="stat-grid reveal">
-          <div class="stat-card">
-            <div class="stat-num">4th</div>
-            <div class="stat-label">Rank in Kerala University</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">MSc</div>
-            <div class="stat-label">Computer Science · DUK</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">BSc</div>
-            <div class="stat-label">Electronics · Kerala Uni</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-eyebrow">Expertise</div>
-        <h2 class="section-title">Skills & <em>Tools</em></h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-category reveal">
-          <div class="skill-cat-icon">📊</div>
-          <div class="skill-cat-title">Data Analytics</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">SQL (PostgreSQL)</span>
-            <span class="skill-tag">Data Wrangling</span>
-            <span class="skill-tag">Exploratory Data Analysis (EDA)</span>
-            <span class="skill-tag">Data Visualization</span>
-          </div>
-        </div>
-        <div class="skill-category reveal">
-          <div class="skill-cat-icon">🤖</div>
-          <div class="skill-cat-title">Machine Learning</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Scikit-learn</span>
-            <span class="skill-tag">Regression</span>
-            <span class="skill-tag">Classification</span>
-            <span class="skill-tag">Clustering</span>
-            <span class="skill-tag">Model Evaluation</span>
-          </div>
-        </div>
-        <div class="skill-category reveal">
-          <div class="skill-cat-icon">📈</div>
-          <div class="skill-cat-title">Libraries & Frameworks</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Pandas</span>
-            <span class="skill-tag">NumPy</span>
-            <span class="skill-tag">Matplotlib</span>
-            <span class="skill-tag">Seaborn</span>
-          </div>
-        </div>
-        <div class="skill-category reveal">
-          <div class="skill-cat-icon">🌐</div>
-          <div class="skill-cat-title">Web Development</div>
-          <div class="skill-tags">
-            <span class="skill-tag">HTML5</span>
-            <span class="skill-tag">CSS3</span>
-            <span class="skill-tag">JavaScript</span>
-          </div>
-        </div>
-        <div class="skill-category reveal">
-          <div class="skill-cat-icon">⚙️</div>
-          <div class="skill-cat-title">Tools & Platforms</div>
-          <div class="skill-tags">
-            <span class="skill-tag">PostgreSQL</span>
-            <span class="skill-tag">Google BigQuery</span>
-            <span class="skill-tag">GitHub</span>
-            <span class="skill-tag">VS Code</span>
-            <span class="skill-tag">Google Colab</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-eyebrow">Academic Journey</div>
-        <h2 class="section-title">Edu<em>cation</em></h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-date">2025 — 2027 · Present</div>
-          <div class="timeline-title">MSc Computer Science — Data Analytics</div>
-          <div class="timeline-inst">Digital University Kerala (DUK) · Thiruvananthapuram, Kerala</div>
-          <div class="timeline-body">
+<div class="highlight-box">
+<p>"Data is not just numbers — it's the story of how the world works."</p>
+</div>
+</div>
+<div class="stat-grid reveal">
+<div class="stat-card">
+<div class="stat-num">4th</div>
+<div class="stat-label">Rank in Kerala University</div>
+</div>
+<div class="stat-card">
+<div class="stat-num">MSc</div>
+<div class="stat-label">Computer Science · DUK</div>
+</div>
+<div class="stat-card">
+<div class="stat-num">BSc</div>
+<div class="stat-label">Electronics · Kerala Uni</div>
+</div>
+<div class="stat-card">
+<div class="stat-num">6+</div>
+<div class="stat-label">Projects Built</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-eyebrow">Expertise</div>
+<h2 class="section-title">Skills &amp; <em>Tools</em></h2>
+</div>
+<div class="skills-grid">
+<div class="skill-category reveal">
+<div class="skill-cat-icon">💻</div>
+<div class="skill-cat-title">Programming Languages</div>
+<div class="skill-tags">
+<span class="skill-tag">Python</span>
+<span class="skill-tag">JavaScript</span>
+</div>
+</div>
+<div class="skill-category reveal">
+<div class="skill-cat-icon">🌐</div>
+<div class="skill-cat-title">Web Development</div>
+<div class="skill-tags">
+<span class="skill-tag">HTML5</span>
+<span class="skill-tag">CSS3</span>
+<span class="skill-tag">Bootstrap</span>
+<span class="skill-tag">Tailwind CSS</span>
+</div>
+</div>
+<div class="skill-category reveal">
+<div class="skill-cat-icon">📊</div>
+<div class="skill-cat-title">Data Analytics</div>
+<div class="skill-tags">
+<span class="skill-tag">SQL</span>
+<span class="skill-tag">PostgreSQL</span>
+<span class="skill-tag">BigQuery</span>
+<span class="skill-tag">Data Cleaning</span>
+<span class="skill-tag">Data Transformation</span>
+<span class="skill-tag">EDA</span>
+<span class="skill-tag">Data Visualization</span>
+</div>
+</div>
+<div class="skill-category reveal">
+<div class="skill-cat-icon">🤖</div>
+<div class="skill-cat-title">Machine Learning</div>
+<div class="skill-tags">
+<span class="skill-tag">Supervised Learning</span>
+<span class="skill-tag">Regression</span>
+<span class="skill-tag">Classification</span>
+<span class="skill-tag">Unsupervised Learning</span>
+<span class="skill-tag">Clustering</span>
+</div>
+</div>
+<div class="skill-category reveal">
+<div class="skill-cat-icon">📚</div>
+<div class="skill-cat-title">Libraries &amp; Frameworks</div>
+<div class="skill-tags">
+<span class="skill-tag">Pandas</span>
+<span class="skill-tag">NumPy</span>
+<span class="skill-tag">Matplotlib</span>
+</div>
+</div>
+<div class="skill-category reveal">
+<div class="skill-cat-icon">🛠️</div>
+<div class="skill-cat-title">Tools &amp; Platforms</div>
+<div class="skill-tags">
+<span class="skill-tag">PostgreSQL</span>
+<span class="skill-tag">Google BigQuery</span>
+<span class="skill-tag">Git</span>
+<span class="skill-tag">GitHub</span>
+<span class="skill-tag">Jupyter</span>
+<span class="skill-tag">Google Colab</span>
+<span class="skill-tag">Docker</span>
+<span class="skill-tag">FastAPI</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-eyebrow">Academic Journey</div>
+<h2 class="section-title">Edu<em>cation</em></h2>
+</div>
+<div class="timeline">
+<div class="timeline-item reveal">
+<div class="timeline-dot"></div>
+<div class="timeline-date">2025 — 2027 · Present</div>
+<div class="timeline-title">MSc Computer Science — Data Analytics</div>
+<div class="timeline-inst">Digital University Kerala (DUK) · Thiruvananthapuram, Kerala</div>
+<div class="timeline-body">
             Specializing in data analytics, machine learning, and advanced computational methods. Engaging with cutting-edge curriculum designed to produce industry-ready data professionals capable of solving complex real-world problems.
           </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-date">2022 — 2025 · Completed</div>
-          <div class="timeline-title">BSc Electronics</div>
-          <div class="timeline-inst">Kerala University · Kerala, India</div>
-          <div class="timeline-body">
+</div>
+<div class="timeline-item reveal">
+<div class="timeline-dot"></div>
+<div class="timeline-date">2022 — 2025 · Completed</div>
+<div class="timeline-title">BSc Electronics</div>
+<div class="timeline-inst">Kerala University · Kerala, India</div>
+<div class="timeline-body">
             Completed with outstanding academic performance — achieved <strong style="color:var(--gold)">4th Rank in Kerala University</strong>. Built a strong foundation in electronic systems, circuits, signal processing, and computational thinking that now fuels data-driven problem solving.
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
- <!-- PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <div class="section-header reveal">
-      <div class="section-eyebrow">Showcase</div>
-      <h2 class="section-title">Projects & <em>Work</em></h2>
-    </div>
-
-    <!-- Machine Learning -->
-    <div class="projects-grid">
-
-      <div class="project-card ml reveal">
-        <div class="project-card-icon">🔤</div>
-        <span class="project-type-badge ml">ML · Deep Learning</span>
-        <div class="project-title">Malayalam Handwritten Character Recognition using KAN</div>
-        <div class="project-desc">
-          A handwritten character recognition system for Malayalam script that replaces the conventional MLP classification head with a Kolmogorov-Arnold Network (KAN), whose learnable spline-based edge activations are better suited to distinguishing the script's visually similar, curvilinear characters. Built on a lightweight depthwise-separable CNN backbone with residual and squeeze-and-excitation attention, the model classifies 119 character classes with 82.72% test accuracy. A controlled ablation study confirmed the KAN head consistently outperforms a standard linear head under identical training conditions. Presented as a research paper at ICCMMAI 2026, Bharata Mata College (Autonomous).
-        </div>
-      </div>
-
-      <div class="project-card ml reveal">
-        <div class="project-card-icon">🛡️</div>
-        <span class="project-type-badge ml">ML · Deep Learning</span>
-        <div class="project-title">Credit Card Fraud Detection System</div>
-        <div class="project-desc">
-          An end-to-end Machine Learning and Deep Learning based Fraud Detection System designed to identify fraudulent credit card transactions in real time. Combines advanced preprocessing, imbalance handling techniques, multiple predictive models, and a deployed Streamlit application for interactive predictions.
-        </div>
-        <div class="project-footer">
-          <a href="https://github.com/lekshmipriya04/Credit-Card-Fraud-Detection-System" target="_blank" rel="noopener" class="project-github-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
-            </svg>
-            View on GitHub
-          </a>
-        </div>
-      </div>
-
-      <div class="project-card web reveal">
-        <div class="project-card-icon">🌦️</div>
-        <span class="project-type-badge web">FastAPI · React · AI</span>
-        <div class="project-title">WeatherGPT — Multilingual Weather Intelligence</div>
-        <div class="project-desc">
-          A real-time atmospheric and agro-travel intelligence platform featuring voice-to-text input via Whisper, multilingual conversational summaries powered by Groq LLM, and IndicBERT/XLM-R regional language parsing (Malayalam, Hindi, English)[cite: 1]. Integrates Leaflet.js for interactive geospatial mapping, route weather waypoint tracking, and satellite NDVI vegetation layer overlays[cite: 1].
-        </div>
-        <div class="project-footer">
-          <a href="https://github.com/lekshmipriya04/weather_gpt" target="_blank" rel="noopener" class="project-github-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
-            </svg>
-            View on GitHub
-          </a>
-        </div>
-      </div>
-
-      <div class="project-card ml reveal">
-        <div class="project-card-icon">🔥</div>
-        <span class="project-type-badge ml">ML · Classification</span>
-        <div class="project-title">Wildfire Risk Classification System</div>
-        <div class="project-desc">
-          Applies supervised machine learning to classify wildfire risk levels across geographic regions using real-world satellite and meteorological data. Three models — SVM, Random Forest, and XGBoost — were trained, evaluated, and compared, with XGBoost identified as the best-performing model for production use.
-        </div>
-        <div class="project-footer">
-          <a href="https://github.com/lekshmipriya04/Wildfire-Risk-CLassification" target="_blank" rel="noopener" class="project-github-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
-            </svg>
-            View on GitHub
-          </a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Web Development -->
-    <div class="projects-category-label reveal">Web Development</div>
-    <div class="projects-grid">
-
-      <div class="project-card web reveal">
-        <div class="project-card-icon">🌤️</div>
-        <span class="project-type-badge web">JavaScript · API</span>
-        <div class="project-title">Weather Dashboard</div>
-        <div class="project-desc">
-          A modern, responsive weather application that provides real-time weather data and a 5-day forecast for cities worldwide. Built with JavaScript and the OpenWeatherMap API, featuring a clean UI designed for an intuitive user experience across all devices.
-        </div>
-        <div class="project-footer">
-          <a href="https://github.com/lekshmipriya04/Weather-Dashboard" target="_blank" rel="noopener" class="project-github-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
-            </svg>
-            View on GitHub
-          </a>
-        </div>
-      </div>
-
-      <div class="project-card web reveal">
-        <div class="project-card-icon">🖥️</div>
-        <span class="project-type-badge web">HTML · CSS · JS</span>
-        <div class="project-title">Personal Portfolio</div>
-        <div class="project-desc">
-          A clean, modern, and responsive personal portfolio website built to showcase skills, education, and achievements as a Data Analyst & Web Developer. Designed with a focus on elegant typography, smooth animations, and a structured presentation of professional work.
-        </div>
-        <div class="project-footer">
-          <a href="https://github.com/lekshmipriya04/Personal-Portfolio" target="_blank" rel="noopener" class="project-github-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
-            </svg>
-            View on GitHub
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </div>
+</div>
+</div>
+</div>
 </section>
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-eyebrow">Showcase</div>
+<h2 class="section-title">Projects &amp; <em>Work</em></h2>
+</div>
+<!-- Machine Learning & AI -->
 
-  <!-- ACHIEVEMENTS -->
-  <section id="achievements">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-eyebrow">Recognition</div>
-        <h2 class="section-title"><em>Achieve</em>ments</h2>
-      </div>
-      <div class="achievement-card reveal">
-        <div class="achievement-rank">4th</div>
-        <div class="achievement-content">
-          <h3>University Rank — BSc Electronics</h3>
-          <p>
+
+<!-- Infrastructure & Systems -->
+
+
+<!-- Web Development -->
+
+
+<div class="projects-grid"><div class="project-card infra reveal">
+<div class="project-card-icon">⚙️</div>
+<span class="project-type-badge infra">Python · FastAPI · Docker · SSH</span>
+<div class="project-title">Distributed Compute Platform</div>
+<ul class="project-bullets">
+<li>Developed a distributed computing platform for executing tasks and ML workloads across multiple machines using centralized orchestration and SSH-based remote execution.</li>
+<li>Designed a zero-install worker approach — the master system handles orchestration and sends execution code and data to remote workers, minimizing worker-side setup requirements.</li>
+<li>Worked with Docker-based services, API integration, and Git-based development across all application components.</li>
+<li>Published the companion <strong>Distributed AI Compute VS Code extension</strong> on the Visual Studio Marketplace.</li>
+</ul>
+<div class="project-footer">
+<a class="project-ext-link" href="https://marketplace.visualstudio.com/items?itemName=aaron43210.distributed-ai-compute" rel="noopener" target="_blank">
+              ↗ VS Code Marketplace
+            </a>
+</div>
+</div><div class="project-card ml reveal">
+<div class="project-card-icon">🔤</div>
+<span class="project-type-badge ml">ML · Deep Learning</span>
+<div class="project-title">Malayalam Handwritten Character Recognition using KAN</div>
+<div class="project-desc">
+            A handwritten character recognition system for Malayalam script that replaces the conventional MLP classification head with a Kolmogorov-Arnold Network (KAN), whose learnable spline-based edge activations are better suited to distinguishing the script's visually similar, curvilinear characters. Built on a lightweight depthwise-separable CNN backbone with residual and squeeze-and-excitation attention, the model classifies 119 character classes with 82.72% test accuracy. Presented as a research paper at ICCMMAI 2026, Bharata Mata College (Autonomous).
+          </div>
+</div><div class="project-card ml reveal">
+<div class="project-card-icon">🛡️</div>
+<span class="project-type-badge ml">ML · Deep Learning</span>
+<div class="project-title">Credit Card Fraud Detection System</div>
+<div class="project-desc">
+            An end-to-end Machine Learning and Deep Learning based Fraud Detection System designed to identify fraudulent credit card transactions in real time. Combines advanced preprocessing, imbalance handling techniques, multiple predictive models, and a deployed Streamlit application for interactive predictions.
+          </div>
+<div class="project-footer">
+<a class="project-github-link" href="https://github.com/lekshmipriya04/Credit-Card-Fraud-Detection-System" rel="noopener" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path>
+</svg>
+              View on GitHub
+            </a>
+</div>
+</div><div class="project-card ml reveal">
+<div class="project-card-icon">🔥</div>
+<span class="project-type-badge ml">ML · Classification</span>
+<div class="project-title">Wildfire Risk Classification System</div>
+<div class="project-desc">
+            Applies supervised machine learning to classify wildfire risk levels across geographic regions using real-world satellite and meteorological data. Three models — SVM, Random Forest, and XGBoost — were trained, evaluated, and compared, with XGBoost identified as the best-performing model for production use.
+          </div>
+<div class="project-footer">
+<a class="project-github-link" href="https://github.com/lekshmipriya04/Wildfire-Risk-CLassification" rel="noopener" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path>
+</svg>
+              View on GitHub
+            </a>
+</div>
+</div><div class="project-card web reveal">
+<div class="project-card-icon">🌦️</div>
+<span class="project-type-badge web">FastAPI · React · AI</span>
+<div class="project-title">WeatherGPT — Multilingual Weather Intelligence</div>
+<div class="project-desc">
+            A real-time atmospheric and agro-travel intelligence platform featuring voice-to-text input via Whisper, multilingual conversational summaries powered by Groq LLM, and IndicBERT/XLM-R regional language parsing (Malayalam, Hindi, English). Integrates Leaflet.js for interactive geospatial mapping, route weather waypoint tracking, and satellite NDVI vegetation layer overlays.
+          </div>
+<div class="project-footer">
+<a class="project-github-link" href="https://github.com/lekshmipriya04/weather_gpt" rel="noopener" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path>
+</svg>
+              View on GitHub
+            </a>
+</div>
+</div><div class="project-card web reveal">
+<div class="project-card-icon">🌤️</div>
+<span class="project-type-badge web">JavaScript · API</span>
+<div class="project-title">Weather Dashboard</div>
+<div class="project-desc">
+            A modern, responsive weather application that provides real-time weather data and a 5-day forecast for cities worldwide. Built with JavaScript and the OpenWeatherMap API, featuring a clean UI designed for an intuitive user experience across all devices.
+          </div>
+<div class="project-footer">
+<a class="project-github-link" href="https://github.com/lekshmipriya04/Weather-Dashboard" rel="noopener" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path>
+</svg>
+              View on GitHub
+            </a>
+</div>
+</div><div class="project-card web reveal">
+<div class="project-card-icon">🖥️</div>
+<span class="project-type-badge web">HTML · CSS · JS</span>
+<div class="project-title">Personal Portfolio</div>
+<div class="project-desc">
+            A clean, modern, and responsive personal portfolio website built to showcase skills, education, and achievements as a Data Analyst &amp; Web Developer. Designed with a focus on elegant typography, smooth animations, and a structured presentation of professional work.
+          </div>
+<div class="project-footer">
+<a class="project-github-link" href="https://github.com/lekshmipriya04/Personal-Portfolio" rel="noopener" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path>
+</svg>
+              View on GitHub
+            </a>
+</div>
+</div></div></div>
+</section>
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-eyebrow">Recognition</div>
+<h2 class="section-title"><em>Achieve</em>ments</h2>
+</div>
+<div class="achievement-card reveal">
+<div class="achievement-rank">4th</div>
+<div class="achievement-content">
+<h3>University Rank — BSc Electronics</h3>
+<p>
             Awarded the prestigious 4th Rank across all of Kerala University in BSc Electronics (2022–2025). This recognition across thousands of students across multiple colleges stands as a testament to consistent academic discipline, deep understanding of the subject matter, and relentless pursuit of excellence.
           </p>
-        </div>
-        <div class="trophy-icon">🏆</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERESTS -->
-  <section id="interests">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-eyebrow">Beyond the Screen</div>
-        <h2 class="section-title">Interests & <em>Hobbies</em></h2>
-      </div>
-      <div class="hobbies-flex">
-        <div class="hobby-card reveal">
-          <span class="hobby-emoji">📊</span>
-          <div class="hobby-name">Data Exploration</div>
-          <div class="hobby-desc">Curiosity · Patterns · Insights</div>
-        </div>
-        <div class="hobby-card reveal">
-          <span class="hobby-emoji">💻</span>
-          <div class="hobby-name">Web Building</div>
-          <div class="hobby-desc">Design · Code · Create</div>
-        </div>
-        <div class="hobby-card reveal">
-          <span class="hobby-emoji">🏸</span>
-          <div class="hobby-name">Badminton</div>
-          <div class="hobby-desc">Agility · Strategy · Focus</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-eyebrow">Let's Connect</div>
-        <h2 class="section-title">Get in <em>Touch</em></h2>
-      </div>
-      <div class="contact-inner">
-        <div class="contact-text reveal">
-          <h3>Open to opportunities, collaborations & conversations.</h3>
-          <p>
+</div>
+<div class="trophy-icon">🏆</div>
+</div>
+</div>
+</section>
+<!-- INTERESTS -->
+<section id="interests">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-eyebrow">Beyond the Screen</div>
+<h2 class="section-title">Interests &amp; <em>Hobbies</em></h2>
+</div>
+<div class="hobbies-flex">
+<div class="hobby-card reveal">
+<span class="hobby-emoji">📊</span>
+<div class="hobby-name">Data Exploration</div>
+<div class="hobby-desc">Curiosity · Patterns · Insights</div>
+</div>
+<div class="hobby-card reveal">
+<span class="hobby-emoji">💻</span>
+<div class="hobby-name">Web Building</div>
+<div class="hobby-desc">Design · Code · Create</div>
+</div>
+<div class="hobby-card reveal">
+<span class="hobby-emoji">🏸</span>
+<div class="hobby-name">Badminton</div>
+<div class="hobby-desc">Agility · Strategy · Focus</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-eyebrow">Let's Connect</div>
+<h2 class="section-title">Get in <em>Touch</em></h2>
+</div>
+<div class="contact-inner">
+<div class="contact-text reveal">
+<h3>Open to opportunities, collaborations &amp; conversations.</h3>
+<p>
             Whether you're looking for a data analyst, need help with a web project, or just want to talk about the future of data science — my inbox is always open. Let's build something meaningful together.
           </p>
-          <a href="mailto:lekshmi04priya@gmail.com" class="btn-primary" style="display:inline-block;">Send me an Email</a>
-        </div>
-
-        <div class="contact-links reveal">
-          <a href="mailto:lekshmi04priya@gmail.com" class="contact-link">
-            <div class="contact-link-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
-                <rect x="2" y="4" width="20" height="16" rx="2"/>
-                <path d="M2 7l10 7 10-7"/>
-              </svg>
-            </div>
-            <div class="contact-link-info">
-              <div class="contact-link-label">Email</div>
-              <div class="contact-link-value">lekshmi04priya@gmail.com</div>
-            </div>
-            <div class="contact-link-arrow">→</div>
-          </a>
-
-          <a href="https://www.linkedin.com/in/lekshmi-priya-m-r-70b517290" target="_blank" rel="noopener" class="contact-link">
-            <div class="contact-link-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent2)" stroke-width="1.5">
-                <rect x="2" y="2" width="20" height="20" rx="3"/>
-                <path d="M7 10v7M7 7v.01M12 10v7M12 13a3 3 0 016 0v4"/>
-              </svg>
-            </div>
-            <div class="contact-link-info">
-              <div class="contact-link-label">LinkedIn</div>
-              <div class="contact-link-value">lekshmi-priya-m-r</div>
-            </div>
-            <div class="contact-link-arrow">→</div>
-          </a>
-
-          <a href="https://github.com/lekshmipriya04" target="_blank" rel="noopener" class="contact-link">
-            <div class="contact-link-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent3)" stroke-width="1.5">
-                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
-              </svg>
-            </div>
-            <div class="contact-link-info">
-              <div class="contact-link-label">GitHub</div>
-              <div class="contact-link-value">lekshmipriya04</div>
-            </div>
-            <div class="contact-link-arrow">→</div>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>Crafted by M. R. Lekshmi Priya · <span>© 2026</span></p>
-  </footer>
-
-  <script>
+<a class="btn-primary" href="mailto:lekshmi04priya@gmail.com" style="display:inline-block;">Send me an Email</a>
+</div>
+<div class="contact-links reveal">
+<a class="contact-link" href="mailto:lekshmi04priya@gmail.com">
+<div class="contact-link-icon">
+<svg fill="none" stroke="var(--accent)" stroke-width="1.5" viewbox="0 0 24 24">
+<rect height="16" rx="2" width="20" x="2" y="4"></rect>
+<path d="M2 7l10 7 10-7"></path>
+</svg>
+</div>
+<div class="contact-link-info">
+<div class="contact-link-label">Email</div>
+<div class="contact-link-value">lekshmi04priya@gmail.com</div>
+</div>
+<div class="contact-link-arrow">→</div>
+</a>
+<a class="contact-link" href="https://www.linkedin.com/in/lekshmi-priya-m-r-70b517290" rel="noopener" target="_blank">
+<div class="contact-link-icon">
+<svg fill="none" stroke="var(--accent2)" stroke-width="1.5" viewbox="0 0 24 24">
+<rect height="20" rx="3" width="20" x="2" y="2"></rect>
+<path d="M7 10v7M7 7v.01M12 10v7M12 13a3 3 0 016 0v4"></path>
+</svg>
+</div>
+<div class="contact-link-info">
+<div class="contact-link-label">LinkedIn</div>
+<div class="contact-link-value">lekshmi-priya-m-r</div>
+</div>
+<div class="contact-link-arrow">→</div>
+</a>
+<a class="contact-link" href="https://github.com/lekshmipriya04" rel="noopener" target="_blank">
+<div class="contact-link-icon">
+<svg fill="none" stroke="var(--accent3)" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path>
+</svg>
+</div>
+<div class="contact-link-info">
+<div class="contact-link-label">GitHub</div>
+<div class="contact-link-value">lekshmipriya04</div>
+</div>
+<div class="contact-link-arrow">→</div>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>
+<p>Crafted by M. R. Lekshmi Priya · <span>© 2026</span></p>
+</footer>
+<script>
     const reveals = document.querySelectorAll('.reveal');
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          setTimeout(() => {
-            entry.target.classList.add('visible');
-          }, 80);
+          setTimeout(() => entry.target.classList.add('visible'), 80);
           observer.unobserve(entry.target);
         }
       });
@@ -1477,9 +1516,7 @@
 
     document.querySelectorAll('.skills-grid, .stat-grid, .hobbies-flex, .contact-links, .projects-grid').forEach(parent => {
       const children = parent.querySelectorAll('.reveal');
-      children.forEach((child, i) => {
-        child.style.transitionDelay = `${i * 80}ms`;
-      });
+      children.forEach((child, i) => { child.style.transitionDelay = `${i * 80}ms`; });
     });
   </script>
 </body>
